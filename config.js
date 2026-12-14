@@ -4,13 +4,15 @@
 // emailEntry: 이메일 질문의 entry 번호 (예: "entry.123456789")
 window.ZEROZ_LIBRARY = {
   name: "제로즈 무료 자료실",
-  tagline: "센터를 열거나 개인레슨을 하는 필라테스 · 요가 · 피트니스 선생님을 위한 무료 브랜드 자료",
+  tagline: "재활 필라테스, 재활 요가, 재활 PT 선생님을 위한 마케팅 · 브랜딩 자료",
   studioLine: "재활운동 선생님을 위한 디자인 스튜디오",
   previewRatio: 0.25,
   formAction: "https://docs.google.com/forms/d/e/1FAIpQLSfMboeDr03eL4ffhDxlm79c9OUhfW291UUy9RH3DKI404_bGA/formResponse",
   emailEntry: "emailAddress",
   consentText: "자료 안내와 제로즈 소식을 이메일로 받는 데 동의합니다. 언제든 수신 거부할 수 있어요.",
   kakaoUrl: "http://pf.kakao.com/_xoNWJX/chat",
+  littlyUrl: "https://open.zeroz.studio",
+  instagramUrl: "https://www.instagram.com/younayanah_zeroz/",
   // 2026-12-14: zeroz.studio/free를 이 자료실로 합침. 맨 위 고정 자료(노션 링크)
   featured: [
     { title: "첫 브랜드 세팅 7단계 · 1부 브랜드 준비 (1~4단계)", desc: "내 손님과 매력 포인트를 찾아 사업의 한 문장을 만들고, 브랜드 이름 · SNS 프로필 · 색과 로고까지 정합니다.", get: "한 문장 · 이름 · 프로필 · 색과 로고", url: "https://www.notion.so/426cf78ee4cf8145a7d7f1363d048916" },
