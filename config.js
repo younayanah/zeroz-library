@@ -5,6 +5,7 @@
 window.ZEROZ_LIBRARY = {
   name: "제로즈 무료 자료실",
   tagline: "재활 필라테스, 재활 요가, 재활 PT 선생님을 위한 마케팅 · 브랜딩 자료",
+  subline: "처음 보는 회원도 믿고 예약할 수 있는 브랜드, 그 방법을 모았습니다.",
   studioLine: "재활운동 선생님을 위한 디자인 스튜디오",
   previewRatio: 0.25,
   formAction: "https://docs.google.com/forms/d/e/1FAIpQLSfMboeDr03eL4ffhDxlm79c9OUhfW291UUy9RH3DKI404_bGA/formResponse",

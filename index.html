@@ -59,6 +59,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 48px;font-size:14px;color
 .links a{color:var(--ink);font-weight:500;text-decoration:none}
 .links a:hover{color:var(--red)}
 .sign{margin:0;line-height:1.6}
+.lead .tag{color:var(--ink);font-weight:500}
 .sign b{display:block;color:var(--red);font-weight:700;font-size:17px}
 .empty{color:var(--sub);padding:20px 0}
 .sec{font-size:15px;font-weight:700;margin:32px 0 10px}
@@ -79,7 +80,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 48px;font-size:14px;color
       <li><a href="https://www.instagram.com/younayanah_zeroz/" target="_blank" rel="noopener">인스타그램 →</a></li>
       <li><a href="http://pf.kakao.com/_xoNWJX/chat" target="_blank" rel="noopener">로고 · 명함 · 시간표 · 웹사이트 문의 → 카카오톡 '제로즈 스튜디오'</a></li>
     </ul>
-    <p class="sign"><b>신뢰, 이유 있는 끌림</b>– 제로즈(ZEROZ)</p>
+    <p class="sign"><b>이유 있는 끌림</b>– 제로즈(ZEROZ)</p>
   </footer>
 </div>
 <script src="config.js"></script>
@@ -116,7 +117,7 @@ function home(){
   const items = DATA.items.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
   const list = items.length ? '<div class="list">'+items.map(i=>'<a class="item" href="#/r/'+encodeURIComponent(i.slug)+'"><small>'+esc(i.kind||'')+'</small><b>'+esc(i.title)+'</b><span>'+esc(i.summary||'')+'</span></a>').join('')+'</div>' : '<p class="empty">댓글로 약속드린 자료가 이 자리에 하나씩 올라와요.</p>';
   const fieldsWith = C.fields.filter(f=>counts[f.key]);
-  app.innerHTML = '<h1>'+esc(C.name)+'</h1><p class="lead">'+esc(C.tagline)+'</p>'+
+  app.innerHTML = '<h1>'+esc(C.name)+'</h1><p class="lead"><b class="tag">'+esc(C.tagline)+'</b>'+(C.subline?'<br>'+esc(C.subline):'')+'</p>'+
     (feat ? '<p class="sec">📕 첫 브랜드 세팅 7단계 · 0원으로 하는 브랜딩</p><div class="feat">'+feat+'</div>' : '')+
     '<p class="sec">새로 올라온 자료</p>'+list+
     (fieldsWith.length ? '<p class="sec">분야별로 보기</p><div class="fields">'+fieldsWith.map(f=>'<a class="field" href="#/f/'+encodeURIComponent(f.key)+'"><em>'+counts[f.key]+'개</em><b>'+esc(f.title)+'</b><span>'+esc(f.desc)+'</span></a>').join('')+'</div>' : '');
